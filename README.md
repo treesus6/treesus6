@@ -1,16 +1,17 @@
-## Hi there 👋
+# Tyler "Tree" Vanderveer
 
-<!--
-**treesus6/treesus6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Vancouver, Washington. I build practical software and run a local home-services business.
 
-Here are some ideas to get you started:
+## SkateQuest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Creator of SkateQuest — Expo / React Native, TypeScript, Supabase, Android/web.
+
+## Mow & Mend LLC
+
+Owner, licensed Washington general contractor in Clark County — lawn, yard, pressure washing, fence, deck, carpentry, painting, concrete, and small remodeling.
+
+## Focus
+
+Shipping useful products, TypeScript mobile/web, testing, accessibility, and security-minded CI.
+
+Mow money, mow problems.
